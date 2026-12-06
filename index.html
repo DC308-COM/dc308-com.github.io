@@ -1,22 +1,568 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEFCON 308 — Western Nebraska Hacker Community</title>
+<meta name="description" content="DEFCON 308 is the local DEF CON group for Western Nebraska (Area Code 308): talks, labs, hardware builds, CTF, and a welcoming hacker community.">
+<link rel="canonical" href="https://dc308.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DEFCON 308 — Western Nebraska Hacker Community">
+<meta property="og:description" content="Meet. Build. Break. Share. The DEF CON group for Western Nebraska, Area Code 308.">
+<meta property="og:url" content="https://dc308.com/">
+<meta property="og:site_name" content="DEFCON 308">
+<meta property="og:image" content="https://dc308.com/images/dc308-logo.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DEFCON 308 — Western Nebraska Hacker Community">
+<meta name="twitter:description" content="Meet. Build. Break. Share. The DEF CON group for Western Nebraska, Area Code 308.">
+<meta name="theme-color" content="#080B0C">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post-card">
-      <div class="post-meta">{{ post.date | date: "%Y.%m.%d" }}</div>
-      <h2 class="post-title"><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h2>
-      <div class="post-excerpt">
-        {% if post.description %}
-          <p>{{ post.description }}</p>
-        {% else %}
-          <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
-        {% endif %}
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="DEFCON 308 — home">
+      <span class="brand-mark">[d/308]</span>
+      <span class="brand-name">DEFCON 308</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">&#9776;</button>
+    <nav class="site-nav" id="siteNav" aria-label="Primary">
+      <a href="#community"><span class="nav-idx">01</span> Community</a>
+      <a href="#tracks"><span class="nav-idx">02</span> Tracks</a>
+      <a href="#projects"><span class="nav-idx">03</span> Projects</a>
+      <a href="#meetups"><span class="nav-idx">04</span> Meetups</a>
+      <a href="#notes"><span class="nav-idx">05</span> Notes</a>
+      <a href="#contact"><span class="nav-idx">06</span> Contact</a>
+      <a class="nav-blog" href="https://blog.dc308.com/">Blog &#8599;</a>
+    </nav>
+    <p class="topbar-loc">308 / Western Nebraska</p>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="eyebrow">Western Nebraska / Area Code 308 / Hacker Community</p>
+      <h1>
+        <span class="hero-name">DEFCON <span class="accent">308</span></span>
+        <span class="hero-sub">Meet. Build. Break. Share.<span class="caret" aria-hidden="true">_</span></span>
+      </h1>
+      <p class="role">DEF CON Group (DCG) <span class="dot">/</span> Est. 2026</p>
+      <p class="lede">DEFCON 308 is the local DEF CON group for Western Nebraska — a community of
+        security researchers, hackers, engineers, sysadmins, students, and hobbyists sharing
+        knowledge about cybersecurity, hardware hacking, reverse engineering, software
+        craftsmanship, and privacy. No fees, no dues, no gatekeeping.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:toor@dc308.com">Join the community &#8594;</a>
+        <a class="btn" href="https://blog.dc308.com/">Read the blog &#8599;</a>
       </div>
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">read more →</a>
-    </article>
-  {% endfor %}
-</div>
+      <div class="process-strip" aria-label="How DC308 works">
+        <span>01&nbsp; Meet</span><span class="arrow" aria-hidden="true">&#8594;</span>
+        <span>02&nbsp; Learn</span><span class="arrow" aria-hidden="true">&#8594;</span>
+        <span>03&nbsp; Build</span><span class="arrow" aria-hidden="true">&#8594;</span>
+        <span>04&nbsp; Break</span><span class="arrow" aria-hidden="true">&#8594;</span>
+        <span>05&nbsp; Document</span><span class="arrow" aria-hidden="true">&#8594;</span>
+        <span>06&nbsp; Share</span>
+      </div>
+      <dl class="stats">
+        <div><dt>Area code</dt><dd>308 &mdash; Western NE</dd></div>
+        <div><dt>Status</dt><dd>Now forming</dd></div>
+        <div><dt>Format</dt><dd>Talks / Labs / Builds</dd></div>
+        <div><dt>Cost</dt><dd>Free &mdash; open to all</dd></div>
+      </dl>
+    </div>
+  </section>
 
-<p class="tagline"><em>DEFCON Group 308 &middot; Western Nebraska &middot; Go Big Red!</em> 🌽</p>
+  <!-- ===================== 01 COMMUNITY ===================== -->
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">01 / The Loop</p>
+          <h2>Curiosity in.<br>Collaboration out.</h2>
+        </div>
+        <p class="sec-note">Free &middot; Open to all &middot; Hands-on.<br>Curiosity to collaboration.</p>
+      </div>
+
+      <div class="pipeline reveal" aria-label="The DC308 community loop">
+        <div class="pipe-node"><span class="pipe-idx">01 / Arrive</span><strong>Show up</strong><span class="pipe-sub">Everyone&rsquo;s welcome</span></div>
+        <div class="pipe-node"><span class="pipe-idx">02 / Learn</span><strong>Talks &amp; labs</strong><span class="pipe-sub">Workshops &amp; demos</span></div>
+        <div class="pipe-node"><span class="pipe-idx">03 / Build</span><strong>Make things</strong><span class="pipe-sub">Hardware &amp; code builds</span></div>
+        <div class="pipe-node"><span class="pipe-idx">04 / Test</span><strong>Break it</strong><span class="pipe-sub">CTF &amp; labs</span></div>
+        <div class="pipe-node"><span class="pipe-idx">05 / Document</span><strong>Write it up</strong><span class="pipe-sub">Build logs on the blog</span></div>
+        <div class="pipe-node"><span class="pipe-idx">06 / Share</span><strong>Show the spoils</strong><span class="pipe-sub">Demos &amp; open discussion</span></div>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <h3>Show up as you are</h3>
+          <p>New to security, deep in a career, or just curious about how things work — pull up a stool. DEFCON Groups are independent, local gatherings for people interested in security, technology, and hacker culture.</p>
+          <div class="chips"><span class="chip">Open to all</span><span class="chip">No fees</span><span class="chip">No gatekeeping</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>Learn out loud</h3>
+          <p>Short talks, workshops, and demos from people in the group — offensive and defensive security, radios and mesh networks, reverse engineering, and whatever someone is bench-testing this month.</p>
+          <div class="chips"><span class="chip">Talks</span><span class="chip">Workshops</span><span class="chip">Demos</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>Build things hands-on</h3>
+          <p>Hardware and code builds over talk. Bring a project, a radio, a board, a half-finished script — or start one at the bench with people who will happily tell you what melted and why.</p>
+          <div class="chips"><span class="chip">Hardware</span><span class="chip">Code builds</span><span class="chip">Open benches</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>Break it — safely &amp; legally</h3>
+          <p>CTF challenges and lab exercises in a controlled, responsible setting. We learn by testing systems we own or are authorized to test, then we talk through how the defenses hold.</p>
+          <div class="chips"><span class="chip">CTF</span><span class="chip">Labs</span><span class="chip">Responsible hacking</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>Write it down</h3>
+          <p>Every build, talk, and lab gets a write-up on the blog — so the knowledge stays in the community long after the meetup pizza is gone. If it happened at DC308, it gets documented.</p>
+          <div class="chips"><span class="chip">Build logs</span><span class="chip">Write-ups</span><span class="chip">blog.dc308.com</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>Share the spoils</h3>
+          <p>Finished something? Bring it back and show it. Open discussions, project demos, and lessons learned — winning or melting, both are worth more when the room hears about it.</p>
+          <div class="chips"><span class="chip">Project demos</span><span class="chip">Open discussion</span><span class="chip">Show &amp; tell</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 02 TRACKS ===================== -->
+  <section class="section" id="tracks">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">02 / Tracks &amp; Benches</p>
+          <h2>Pick a bench.<br>Pull up a stool.</h2>
+        </div>
+        <p class="sec-note">Community practice<br>Talks / Labs / Builds</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <p class="card-kicker">Bench / Hardware</p>
+          <h3>Hardware hacking</h3>
+          <p class="tools">Embedded &middot; SDR &middot; LoRa / Meshtastic</p>
+          <p>Boards, radios, and antennas. Teardown nights, SDR listening sessions, and mesh-network experiments across western Nebraska distances.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card-kicker">Bench / Defense</p>
+          <h3>Defensive security</h3>
+          <p class="tools">Blue team &middot; Home lab &middot; Detection</p>
+          <p>Hardening, logging, and detection practice — home-lab setups, incident walkthroughs, and making the good guys&rsquo; job easier.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card-kicker">Bench / Offense (Labs)</p>
+          <h3>Offensive fundamentals</h3>
+          <p class="tools">CTF &middot; Web labs &middot; Privilege &amp; boundaries</p>
+          <p>Capture-the-flag challenges and authorized lab targets. Learn how attacks work so defenses make sense — always on systems we own or have permission to test.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card-kicker">Bench / Software</p>
+          <h3>Software &amp; automation</h3>
+          <p class="tools">Python &middot; Scripting &middot; Self-hosting</p>
+          <p>Tools that save the humans: scripting, automation, and self-hosted services you actually control. Software craftsmanship, demoed live.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card-kicker">Bench / Compute</p>
+          <h3>Local AI &amp; compute</h3>
+          <p class="tools">Local models &middot; GPU labs &middot; Inference</p>
+          <p>Running models on hardware you own — benchmarks, GPUs, and the failure modes nobody puts in the marketing deck. Real configs, real numbers.</p>
+        </article>
+        <article class="card reveal">
+          <p class="card-kicker">Bench / Privacy &amp; Physical</p>
+          <h3>Privacy &amp; the physical world</h3>
+          <p class="tools">Privacy tooling &middot; Lock sport &middot; OPSEC</p>
+          <p>Threat models for real lives, privacy tools that fit normal people, and lock sport at the bench — skills for understanding the physical side of security.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">03 / Now Building</p>
+          <h2>Live now.<br>Forming next.</h2>
+        </div>
+        <p class="sec-note">Main site &middot; Blog &middot; First meetup<br>Built in the open, on GitHub.</p>
+      </div>
+
+      <div class="work-item reveal">
+        <div class="work-graphic" aria-hidden="true">
+          <div class="mini-table">
+            <div class="mt-row mt-head"><span>Site</span><span>Role</span><span>State</span></div>
+            <div class="mt-row"><span>dc308.com</span><span>Main site</span><span class="state-live">Live</span></div>
+            <div class="mt-row"><span>blog.dc308.com</span><span>Notebook</span><span class="state-live">Live</span></div>
+            <div class="mt-row"><span>Meetup bench</span><span>Kickoff</span><span class="state-next">Forming</span></div>
+          </div>
+          <div class="dash-strip"></div>
+          <p class="graphic-label">Meet / Build / Break / Write / Share</p>
+        </div>
+        <div class="work-copy">
+          <p class="card-kicker">Live / Main site + blog</p>
+          <h3>One front door, one notebook</h3>
+          <p>This page is the front door — who we are, what we run, how to find us.
+            The notebook lives next door at <a href="https://blog.dc308.com/">blog.dc308.com</a>:
+            meetup notes, build logs, and write-ups, newest first. Two homes, one community,
+            linked both ways.</p>
+          <div class="chips"><span class="chip">dc308.com</span><span class="chip">blog.dc308.com</span><span class="chip">GitHub Pages</span></div>
+        </div>
+      </div>
+
+      <div class="work-item reveal">
+        <div class="work-graphic" aria-hidden="true">
+          <div class="mini-table">
+            <div class="mt-row mt-head"><span>Stage</span><span>What</span><span>When</span></div>
+            <div class="mt-row"><span>Announce</span><span>Blog post</span><span>First</span></div>
+            <div class="mt-row"><span>Gather</span><span>Bench night</span><span>Next</span></div>
+            <div class="mt-row"><span>Repeat</span><span>Monthly rhythm</span><span>After</span></div>
+          </div>
+          <div class="dash-strip"></div>
+          <p class="graphic-label">Announce / Gather / Build / Repeat</p>
+        </div>
+        <div class="work-copy">
+          <p class="card-kicker">Forming / First meetup</p>
+          <h3>The first bench night</h3>
+          <p>DC308 launched on the blog in November 2026. The first in-person bench night is
+            next: an open, bring-what-you&rsquo;re-working-on kickoff. Date and place will be
+            announced on the blog first — then pinned here.</p>
+          <div class="chips"><span class="chip">Announced on the blog</span><span class="chip">Bring a project</span><span class="chip">All levels</span></div>
+        </div>
+      </div>
+
+      <div class="work-item reveal">
+        <div class="work-graphic" aria-hidden="true">
+          <div class="mini-table">
+            <div class="mt-row mt-head"><span>Home</span><span>Content</span><span>Access</span></div>
+            <div class="mt-row"><span>DC308-COM</span><span>Tools &amp; sites</span><span class="state-live">Open</span></div>
+            <div class="mt-row"><span>This site</span><span>Main + blog</span><span class="state-live">Open</span></div>
+            <div class="mt-row"><span>Your project</span><span>Show the bench</span><span class="state-next">Pitch in</span></div>
+          </div>
+          <div class="dash-strip"></div>
+          <p class="graphic-label">Build / Publish / Demo / Repeat</p>
+        </div>
+        <div class="work-copy">
+          <p class="card-kicker">Open / Group projects</p>
+          <h3>Built by the group, for the group</h3>
+          <p>Group work lives at <a href="https://github.com/DC308-COM">github.com/DC308-COM</a>.
+            Have a build, a lab, or a tool the bench should see? That is exactly what meetups
+            are for — bring it, demo it, document it.</p>
+          <div class="chips"><span class="chip">github.com/DC308-COM</span><span class="chip">Open source</span><span class="chip">Project demos</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 04 MEETUPS ===================== -->
+  <section class="section" id="meetups">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">04 / Meetups &amp; Milestones</p>
+          <h2>Just getting<br>started.</h2>
+        </div>
+        <p class="sec-note">Western Nebraska &middot; Area Code 308<br>Announcements land on the blog first.</p>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <p class="tl-date">2026-11-14</p>
+          <h3>Welcome to DEFCON 308</h3>
+          <p>The blog launches and the group opens its doors: research, security, hardware,
+            and hacker community for Western Nebraska. <a href="https://blog.dc308.com/welcome-to-defcon-308/">Read the launch post &#8599;</a></p>
+        </div>
+        <div class="tl-item">
+          <p class="tl-date">2026 &middot; Now forming</p>
+          <h3>A regular meetup rhythm</h3>
+          <p>Getting the cadence set — talks, labs, and bench nights people can plan around.
+            Format will stay hands-on and practical; curiosity is the only prerequisite.</p>
+        </div>
+        <div class="tl-item">
+          <p class="tl-date">Next</p>
+          <h3>First bench night</h3>
+          <p>Date, place, and agenda announced on <a href="https://blog.dc308.com/">blog.dc308.com</a> first,
+            then pinned in this timeline. Want a heads-up? <a href="mailto:toor@dc308.com">Email toor@dc308.com</a>.</p>
+        </div>
+      </div>
+
+      <div class="sec-head reveal approach-head">
+        <div>
+          <p class="eyebrow">Engineering Approach</p>
+          <h2>How we work</h2>
+        </div>
+        <p class="sec-note">Practical hacking. Clear ownership.<br>Continuous learning.</p>
+      </div>
+      <div class="cards cards-3">
+        <article class="card reveal">
+          <p class="big-idx">01</p>
+          <h3>Understand before building</h3>
+          <p class="tools">Context before tools</p>
+          <p>Map the system, the constraints, and the threat model first. The right tool only exists after the problem is actually understood.</p>
+        </article>
+        <article class="card reveal">
+          <p class="big-idx">02</p>
+          <h3>Break it safely &amp; legally</h3>
+          <p class="tools">Responsible &amp; authorized</p>
+          <p>We test what we own or are authorized to test. Labs and CTFs are the training ground; real-world targets are not.</p>
+        </article>
+        <article class="card reveal">
+          <p class="big-idx">03</p>
+          <h3>Write it down, share it</h3>
+          <p class="tools">Document &amp; share</p>
+          <p>Build logs and write-ups on the blog turn one evening&rsquo;s tinkering into community knowledge anyone can reuse.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 05 NOTES ===================== -->
+  <section class="section" id="notes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">05 / Field Notes</p>
+          <h2>Notes from<br>the bench.</h2>
+        </div>
+        <p class="sec-note">Real experiments. Firsthand notes.<br>Newest first, over on the blog.</p>
+      </div>
+
+      <div class="notes-grid">
+        <a class="spotlight reveal" href="https://blog.dc308.com/welcome-to-defcon-308/">
+          <span class="spot-meta"><span>Community / Launch</span><time datetime="2026-11-14">14/11/2026</time></span>
+          <span class="spot-title">Welcome to DEFCON 308</span>
+          <span class="spot-desc">Launching the DEFCON group for Western Nebraska — offensive security, blue-team defense, hardware hacking, radio/mesh networks, reverse engineering, and local AI systems.</span>
+          <span class="read-link">Read the article &#8599;</span>
+        </a>
+        <div class="notes-side">
+          <div class="editor-note reveal">
+            <p class="eyebrow">A note from 308</p>
+            <p>New here? Start with the welcome post — it is the whole pitch in one page: who we are, what a DEFCON Group is, and how to stay connected.</p>
+            <a href="https://blog.dc308.com/welcome-to-defcon-308/">Start with the welcome post &#8599;</a>
+          </div>
+          <article class="card reveal">
+            <p class="card-kicker">The notebook</p>
+            <h3>blog.dc308.com</h3>
+            <p>Meetup notes, build logs, CTF write-ups, and project updates live on the blog —
+              the group&rsquo;s notebook. This main site links in; the blog links back. Everything
+              has exactly one home.</p>
+            <div class="chips"><span class="chip">Build logs</span><span class="chip">CTF write-ups</span><span class="chip">Meetup notes</span></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="sec-head reveal latest-head">
+        <div>
+          <p class="eyebrow">Latest</p>
+          <h2>Latest entries</h2>
+        </div>
+        <p class="sec-note">Newest first. The full, living list<br>is on the blog itself.</p>
+      </div>
+      <ol class="latest-list reveal">
+        <li>
+          <a class="latest-item" href="https://blog.dc308.com/welcome-to-defcon-308/">
+            <time class="latest-date" datetime="2026-11-14">14/11/2026</time>
+            <span class="latest-title">Welcome to DEFCON 308</span>
+            <span class="latest-cat">Community &#8599;</span>
+          </a>
+        </li>
+      </ol>
+      <p class="latest-more reveal">More entries as meetups happen — <a href="https://blog.dc308.com/">browse the blog &#8599;</a> or take the <a href="https://blog.dc308.com/feed.xml">RSS feed &#8599;</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 06 CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">06 / Contact</p>
+          <h2>Say hello,<br>hacker.</h2>
+        </div>
+        <p class="sec-note">Email &middot; GitHub &middot; Blog<br>Try the terminal below.</p>
+      </div>
+
+      <div class="terminal reveal">
+        <div class="term-head" aria-hidden="true">
+          <span class="term-dots"><i class="d-rd"></i><i class="d-am"></i><i class="d-cy"></i></span>
+          <span class="term-title">dc308 / main_SITE_</span>
+          <span class="term-badge">interactive</span>
+        </div>
+        <div class="term-body">
+          <pre id="termOut" aria-live="polite"></pre>
+          <form id="termForm" autocomplete="off">
+            <label for="termInput"><span class="prompt">$</span></label>
+            <input id="termInput" type="text" spellcheck="false" autocomplete="off"
+                   placeholder="type 'help' and hit enter" aria-label="Terminal command input">
+          </form>
+        </div>
+        <div class="term-hints" aria-label="Suggested commands">
+          <button type="button" data-cmd="help">help</button>
+          <button type="button" data-cmd="whoami">whoami</button>
+          <button type="button" data-cmd="meetups">meetups</button>
+          <button type="button" data-cmd="tracks">tracks</button>
+          <button type="button" data-cmd="blog">blog</button>
+          <button type="button" data-cmd="contact">contact</button>
+          <button type="button" data-cmd="github">github</button>
+          <button type="button" data-cmd="clear">clear</button>
+        </div>
+      </div>
+
+      <div class="contact-btns reveal">
+        <a class="btn" href="mailto:toor@dc308.com">Email <span class="btn-sub">toor@dc308.com &#8599;</span></a>
+        <a class="btn" href="https://github.com/DC308-COM">GitHub <span class="btn-sub">DC308-COM &#8599;</span></a>
+        <a class="btn" href="https://blog.dc308.com/">Blog <span class="btn-sub">blog.dc308.com &#8599;</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="/images/dc308-logo.jpeg" alt="DEFCON 308 logo" width="72" height="72">
+        <div>
+          <p class="foot-name">DEFCON 308</p>
+          <p class="foot-tag">Western Nebraska &middot; Area Code 308</p>
+          <p class="foot-neb"><em>Proudly Made in Nebraska. Go Big Red! &#127384; <a href="https://xkcd.com/2347/">https://xkcd.com/2347/</a></em></p>
+        </div>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <ul>
+          <li><a href="#community">Community</a></li>
+          <li><a href="#tracks">Tracks</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#meetups">Meetups</a></li>
+          <li><a href="#notes">Notes</a></li>
+          <li><a href="https://blog.dc308.com/">Blog &#8599;</a></li>
+          <li><a href="https://github.com/DC308-COM">GitHub &#8599;</a></li>
+          <li><a href="mailto:toor@dc308.com">Email &#8599;</a></li>
+          <li><a href="https://blog.dc308.com/feed.xml">RSS &#8599;</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>&copy; 2026 DEFCON 308 &middot; A DEF CON Group &middot; Western Nebraska Hacker Community</p>
+      <a href="#top" aria-label="Back to top">&#8593;</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  /* ---- mobile nav ---- */
+  var toggle = document.getElementById("navToggle");
+  var nav = document.getElementById("siteNav");
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
+  });
+
+  /* ---- scroll reveal ---- */
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var items = document.querySelectorAll(".reveal");
+  if (reduce || !("IntersectionObserver" in window)) {
+    items.forEach(function (el) { el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---- contact terminal ---- */
+  var out = document.getElementById("termOut");
+  var form = document.getElementById("termForm");
+  var input = document.getElementById("termInput");
+
+  function print(text, cls) {
+    var line = document.createElement("span");
+    line.className = "term-line" + (cls ? " " + cls : "");
+    line.textContent = text;
+    out.appendChild(line);
+    out.appendChild(document.createTextNode("\n"));
+  }
+  function echo(cmd) { print("$ " + cmd, "term-cmd"); }
+
+  var COMMANDS = {
+    help: function () {
+      print("Available commands:");
+      print("  whoami    — who DC308 is");
+      print("  meetups   — meetup status & what's next");
+      print("  tracks    — benches & tracks");
+      print("  blog      — open blog.dc308.com");
+      print("  contact   — how to reach the group");
+      print("  github    — open github.com/DC308-COM");
+      print("  clear     — clear the terminal");
+    },
+    whoami: function () {
+      print("DEFCON 308 — Western Nebraska hacker community");
+      print("The DEF CON Group for Area Code 308. Est. 2026.");
+      print("Free, open, hands-on: talks, labs, builds, and CTF.");
+    },
+    meetups: function () {
+      print("Status: NOW FORMING");
+      print("First bench night is next — date & place announced on blog.dc308.com first.");
+      print("Want a heads-up? Email toor@dc308.com.");
+    },
+    tracks: function () {
+      print("Benches: Hardware hacking / Defensive security / Offensive fundamentals (labs)");
+      print("         Software & automation / Local AI & compute / Privacy & physical");
+    },
+    blog: function () {
+      print("Opening https://blog.dc308.com ...");
+      window.open("https://blog.dc308.com/", "_blank", "noopener");
+    },
+    contact: function () {
+      print("Email:  toor@dc308.com");
+      print("GitHub: github.com/DC308-COM");
+      print("Blog:   blog.dc308.com");
+    },
+    github: function () {
+      print("Opening https://github.com/DC308-COM ...");
+      window.open("https://github.com/DC308-COM/", "_blank", "noopener");
+    },
+    clear: function () { out.textContent = ""; }
+  };
+
+  function run(raw) {
+    var cmd = (raw || "").trim().toLowerCase();
+    if (!cmd) return;
+    echo(raw.trim());
+    if (COMMANDS[cmd]) { COMMANDS[cmd](); }
+    else { print("command not found: " + cmd.split(/\s+/)[0] + " — type 'help'"); }
+    input.value = "";
+  }
+
+  /* boot output */
+  print("dc308 / main_SITE_ — interactive shell", "term-dim");
+  print("DEFCON 308 · Western Nebraska · Area Code 308", "term-accent");
+  print("Type 'help' and hit enter, or tap a command below.");
+  print("");
+
+  form.addEventListener("submit", function (e) { e.preventDefault(); run(input.value); });
+  document.querySelectorAll(".term-hints button").forEach(function (btn) {
+    btn.addEventListener("click", function () { run(btn.getAttribute("data-cmd")); input.focus(); });
+  });
+  document.querySelector(".terminal").addEventListener("click", function () { input.focus(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — DEFCON 308</title>
+<meta name="theme-color" content="#080B0C">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .nf { padding: 120px 0 140px; text-align: left; }
+  .nf .code { font-family: var(--disp); font-weight: 700; font-size: clamp(4rem, 14vw, 9rem); line-height: 1; color: var(--rd); }
+  .nf p { color: var(--txt-dim); max-width: 560px; margin-top: 16px; }
+  .nf .cmd { font-family: var(--mono); color: var(--cy); margin-top: 28px; }
+  .nf .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<main id="main">
+  <section class="nf">
+    <div class="wrap">
+      <p class="eyebrow">dc308:~$ ./this-page --not-found<span class="caret" aria-hidden="true">_</span></p>
+      <p class="code">404</p>
+      <p>That address doesn&rsquo;t resolve to anything in Area Code 308. The page may have
+        moved to the blog, or it never existed. Either way: back to known territory.</p>
+      <p class="cmd">$ cd / && ./home</p>
+      <div class="links">
+        <a class="btn btn-primary" href="/">Back to dc308.com &#8594;</a>
+        <a class="btn" href="https://blog.dc308.com/">Go to the blog &#8599;</a>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
