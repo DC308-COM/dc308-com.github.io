@@ -11,6 +11,6 @@ every item below has a matching issue, and vice versa.
 
 ## Done
 
-- [x] Launch the new profile-style main site; move the former blog to `blog.dc308.com` (`DC308-COM/blog`)
+- [x] Launch the new profile-style main site; move the former blog to `blog.dc308.com` ([#3](https://github.com/DC308-COM/dc308-com.github.io/pull/3), blog in `DC308-COM/blog`)
 
 *Proudly Made in Nebraska. Go Big Red! 🌽 <https://xkcd.com/2347/>*
