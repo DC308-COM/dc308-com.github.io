@@ -7,7 +7,7 @@ every item below has a matching issue, and vice versa.
 
 - [ ] Add meetup schedule section once first meetup is announced ([#1](https://github.com/DC308-COM/dc308-com.github.io/issues/1))
 - [ ] Collect community track and project proposals ([#2](https://github.com/DC308-COM/dc308-com.github.io/issues/2))
-- [ ] Verify blog.dc308.com resolves and loads after the Namecheap CNAME ([DC308-COM/blog#1](https://github.com/DC308-COM/blog/issues/1))
+- [x] Verify blog.dc308.com resolves and loads after the Namecheap CNAME ([DC308-COM/blog#1](https://github.com/DC308-COM/blog/issues/1)) — done 2026-12-06
 
 ## Done
 
