@@ -22,6 +22,9 @@ The old Jekyll blog that used to live here moved to `blog.dc308.com`
 - `favicon.svg`, `404.html` — site chrome
 - `welcome-to-defcon-308/`, `about/` — redirect shims to the blog so old
   links keep working
+- `community/`, `tracks/`, `projects/`, `meetups/`, `notes/`, `contact/` —
+  "Coming Soon" stubs so the nav section names don't 404 as page URLs;
+  each links back to its section on the main page
 - `CNAME` — `dc308.com` (GitHub Pages custom domain)
 
 To preview locally, serve the folder with any static server, e.g.
